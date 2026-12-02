@@ -1,0 +1,402 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Chamath Ashen - Data Science undergraduate specializing in Machine Learning, Artificial Intelligence and NLP.">
+
+    <title>Chamath Ashen | Data Scientist & ML Enthusiast</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <nav class="navbar container">
+            <a href="#home" class="logo">CA<span>.</span></a>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <button id="themeToggle" aria-label="Toggle theme">☾</button>
+                <button class="menu-toggle" id="menuToggle" aria-label="Open navigation">☰</button>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- HERO -->
+        <section class="hero container" id="home">
+
+            <div class="hero-content">
+                <p class="eyebrow">
+                    <span class="status-dot"></span>
+                    AVAILABLE FOR INTERNSHIP OPPORTUNITIES
+                </p>
+
+                <h1>
+                    Hi, I'm <span class="gradient-text">Chamath Ashen.</span>
+                </h1>
+
+                <h2>Data Science Undergraduate</h2>
+
+                <p class="hero-description">
+                    Exploring the intersection of Machine Learning,
+                    Artificial Intelligence and Data Science to build
+                    intelligent solutions for real-world problems.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary">Explore My Work ↗</a>
+                    <a href="#contact" class="btn btn-outline">Get In Touch</a>
+                </div>
+
+                <div class="social-links">
+                    <a href="https://github.com/Chama1010" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+                    <a href="https://linkedin.com/in/chamathashen" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+                    <a href="mailto:ashenchamath1010@gmail.com">Email ↗</a>
+                </div>
+            </div>
+
+            <div class="hero-image-wrapper">
+                <div class="image-glow"></div>
+                <img src="assets/k.png" alt="Chamath Ashen" class="profile-image">
+                <div class="image-tag">DATA SCIENCE / AI</div>
+            </div>
+
+            <div class="scroll-indicator">SCROLL TO EXPLORE ↓</div>
+        </section>
+
+        <!-- ABOUT -->
+        <section class="section container" id="about">
+            <div class="section-heading">
+                <p class="eyebrow">01 / INTRODUCTION</p>
+                <h2>About <span class="gradient-text">Me</span></h2>
+            </div>
+
+            <div class="about-grid">
+                <div class="about-text">
+                    <h3>Turning data into meaningful insights and intelligent solutions.</h3>
+
+                    <p>
+                        I am an undergraduate pursuing a BSc (Hons) in
+                        Data Science at Sabaragamuwa University of Sri Lanka.
+                        My interests include Machine Learning, Artificial
+                        Intelligence, Natural Language Processing and
+                        predictive modelling.
+                    </p>
+
+                    <p>
+                        I enjoy working with data, developing machine
+                        learning models and transforming technical ideas
+                        into practical applications. I am continuously
+                        improving my skills through academic work,
+                        collaborative projects and independent learning.
+                    </p>
+
+                    <a href="mailto:ashenchamath1010@gmail.com" class="text-link">
+                        Let's connect ↗
+                    </a>
+                </div>
+
+                <div class="about-cards">
+                    <div class="info-card">
+                        <span class="card-icon">⌘</span>
+                        <h4>Machine Learning</h4>
+                        <p>Predictive modelling and intelligent systems.</p>
+                    </div>
+
+                    <div class="info-card">
+                        <span class="card-icon">◈</span>
+                        <h4>Data Science</h4>
+                        <p>Data analysis, visualization and insights.</p>
+                    </div>
+
+                    <div class="info-card">
+                        <span class="card-icon">◎</span>
+                        <h4>Natural Language Processing</h4>
+                        <p>Multilingual text processing and classification.</p>
+                    </div>
+
+                    <div class="info-card">
+                        <span class="card-icon">⚙</span>
+                        <h4>Model Deployment</h4>
+                        <p>Building APIs and interactive applications.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PROJECTS -->
+        <section class="section container" id="projects">
+            <div class="section-heading">
+                <p class="eyebrow">02 / SELECTED WORK</p>
+                <h2>Featured <span class="gradient-text">Projects</span></h2>
+                <p class="section-description">
+                    A selection of academic and personal projects.
+                </p>
+            </div>
+
+            <div class="project-filters">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="ml">Machine Learning</button>
+                <button class="filter-btn" data-filter="ai">AI / NLP</button>
+                <button class="filter-btn" data-filter="data">Data Science</button>
+            </div>
+
+            <div class="projects-grid">
+
+                <article class="project-card" data-category="ai">
+                    <div class="project-top">
+                        <span class="project-number">01</span>
+                        <span class="project-type">AI / NLP</span>
+                    </div>
+                    <h3>TensorForge 2.0</h3>
+                    <p>
+                        A multilingual customer support ticket
+                        classification and routing system using
+                        transformer-based language models.
+                    </p>
+                    <div class="tags">
+                        <span>Python</span>
+                        <span>XLM-RoBERTa</span>
+                        <span>FastAPI</span>
+                        <span>React</span>
+                    </div>
+                    <a href="https://github.com/Chama1010" target="_blank" rel="noopener noreferrer" class="project-link">
+                        Explore project ↗
+                    </a>
+                </article>
+
+                <article class="project-card" data-category="ml">
+                    <div class="project-top">
+                        <span class="project-number">02</span>
+                        <span class="project-type">Machine Learning</span>
+                    </div>
+                    <h3>Energy Forecasting</h3>
+                    <p>
+                        A machine learning-based energy forecasting
+                        project using appliance energy consumption
+                        data and predictive modelling.
+                    </p>
+                    <div class="tags">
+                        <span>Python</span>
+                        <span>Random Forest</span>
+                        <span>XGBoost</span>
+                        <span>Streamlit</span>
+                    </div>
+                    <a href="https://github.com/Chama1010/ML_Based_Energy_Forecasting" target="_blank" rel="noopener noreferrer" class="project-link">
+                        Explore project ↗
+                    </a>
+                </article>
+
+                <article class="project-card" data-category="ml">
+                    <div class="project-top">
+                        <span class="project-number">03</span>
+                        <span class="project-type">Web / ML</span>
+                    </div>
+                    <h3>Safe Plates</h3>
+                    <p>
+                        An allergy-aware recipe finder designed
+                        to help users discover recipes based on
+                        dietary restrictions and preferences.
+                    </p>
+                    <div class="tags">
+                        <span>Python</span>
+                        <span>Flask</span>
+                        <span>SQLAlchemy</span>
+                        <span>SQLite</span>
+                    </div>
+                    <a href="https://github.com/Chama1010/Safe_Plates" target="_blank" rel="noopener noreferrer" class="project-link">
+                        Explore project ↗
+                    </a>
+                </article>
+
+                <article class="project-card" data-category="data">
+                    <div class="project-top">
+                        <span class="project-number">04</span>
+                        <span class="project-type">Graph Theory</span>
+                    </div>
+                    <h3>Parking Allocation Optimization</h3>
+                    <p>
+                        A constrained bipartite matching approach
+                        to heterogeneous parking allocation using
+                        graph theory and optimization algorithms.
+                    </p>
+                    <div class="tags">
+                        <span>Python</span>
+                        <span>Graph Theory</span>
+                        <span>Hungarian Algorithm</span>
+                        <span>Optimization</span>
+                    </div>
+                    <a href="https://github.com/Chama1010" target="_blank" rel="noopener noreferrer" class="project-link">
+                        Explore project ↗
+                    </a>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- SKILLS -->
+        <section class="section container" id="skills">
+            <div class="section-heading">
+                <p class="eyebrow">03 / TECHNICAL EXPERTISE</p>
+                <h2>Technical <span class="gradient-text">Skills</span></h2>
+            </div>
+
+            <div class="skills-grid">
+
+                <div class="skill-card">
+                    <h3>Programming & Data</h3>
+                    <div class="skill-list">
+                        <span>Python</span>
+                        <span>SQL</span>
+                        <span>Pandas</span>
+                        <span>NumPy</span>
+                        <span>Matplotlib</span>
+                    </div>
+                </div>
+
+                <div class="skill-card">
+                    <h3>Machine Learning & AI</h3>
+                    <div class="skill-list">
+                        <span>Scikit-learn</span>
+                        <span>XGBoost</span>
+                        <span>PyTorch</span>
+                        <span>XLM-RoBERTa</span>
+                        <span>NLP</span>
+                    </div>
+                </div>
+
+                <div class="skill-card">
+                    <h3>Development & Deployment</h3>
+                    <div class="skill-list">
+                        <span>FastAPI</span>
+                        <span>Flask</span>
+                        <span>Streamlit</span>
+                        <span>React</span>
+                        <span>Git / GitHub</span>
+                    </div>
+                </div>
+
+                <div class="skill-card">
+                    <h3>Data Engineering & Cloud</h3>
+                    <div class="skill-list">
+                        <span>AWS S3</span>
+                        <span>AWS Glue</span>
+                        <span>Amazon Athena</span>
+                        <span>Docker</span>
+                        <span>ETL Fundamentals</span>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- EDUCATION -->
+        <section class="section container" id="education">
+            <div class="section-heading">
+                <p class="eyebrow">04 / ACADEMIC BACKGROUND</p>
+                <h2>Education & <span class="gradient-text">Experience</span></h2>
+            </div>
+
+            <div class="timeline">
+
+                <div class="timeline-item">
+                    <span class="timeline-date">2024 – PRESENT</span>
+                    <div>
+                        <h3>BSc (Hons) in Data Science</h3>
+                        <h4>Sabaragamuwa University of Sri Lanka</h4>
+                        <p>
+                            Undergraduate studies in Data Science,
+                            Machine Learning, Statistics, Algorithms
+                            and related computing disciplines.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <span class="timeline-date">NOV 2023 – APR 2024</span>
+                    <div>
+                        <h3>Banking Intern</h3>
+                        <h4>Seylan Bank PLC</h4>
+                        <p>
+                            Professional internship experience
+                            in the banking sector.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <span class="timeline-date">2025</span>
+                    <div>
+                        <h3>SLUG 2025 – Taekwondo Team Member</h3>
+                        <h4>Rajarata University</h4>
+                        <p>
+                            Represented Sabaragamuwa University
+                            as part of its Taekwondo team.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <span class="timeline-date">ONGOING</span>
+                    <div>
+                        <h3>IBM Data Engineering Professional Certificate</h3>
+                        <h4>Coursera</h4>
+                        <p>Currently enrolled in professional learning.</p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- CONTACT -->
+        <section class="section contact-section container" id="contact">
+            <p class="eyebrow">05 / GET IN TOUCH</p>
+            <h2>Let's build something <span class="gradient-text">meaningful.</span></h2>
+            <p>
+                Interested in collaboration, internship opportunities
+                or discussing Data Science and AI? Feel free to contact me.
+            </p>
+
+            <a href="mailto:ashenchamath1010@gmail.com" class="btn btn-primary">
+                Send Me an Email ↗
+            </a>
+
+            <div class="contact-details">
+                <a href="mailto:ashenchamath1010@gmail.com">
+                    ashenchamath1010@gmail.com
+                </a>
+                <a href="https://github.com/Chama1010" target="_blank" rel="noopener noreferrer">GitHub</a>
+                <a href="https://linkedin.com/in/chamathashen" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>© <span id="year"></span> Chamath Ashen. Built with curiosity and code.</p>
+            <a href="#home">Back to top ↑</a>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
